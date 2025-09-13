@@ -20,6 +20,7 @@ app.get("/convert/km-to-miles/:value", (req, res) => {
   const km = parseFloat(req.params.value);
   const miles = km * 0.621371;
   res.json({ km, miles });
+  
   imagen: `http://localhost:${PORT}/km.png`
 });
 
